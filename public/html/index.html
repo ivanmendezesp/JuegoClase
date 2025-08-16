@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Piedra Papel Tijera Lagarto Spock</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Piedra · Papel · Tijera · Lagarto · Spock</h1>
+
+      <div id="choices" class="choices-row">
+        <button class="choice" aria-label="Piedra" onclick="selectChoice('piedra')">
+          <img src="../assets/piedra.png" alt="Piedra" />
+          <span>Piedra</span>
+        </button>
+        <button class="choice" aria-label="Papel" onclick="selectChoice('papel')">
+          <img src="../assets/papel.png" alt="Papel" />
+          <span>Papel</span>
+        </button>
+        <button class="choice" aria-label="Tijera" onclick="selectChoice('tijera')">
+          <img src="../assets/tijera.png" alt="Tijera" />
+          <span>Tijera</span>
+        </button>
+        <button class="choice" aria-label="Lagarto" onclick="selectChoice('lagarto')">
+          <img src="../assets/lagarto.png" alt="Lagarto" />
+          <span>Lagarto</span>
+        </button>
+        <button class="choice" aria-label="Spock" onclick="selectChoice('spock')">
+          <img src="../assets/spock.png" alt="Spock" />
+          <span>Spock</span>
+        </button>
+      </div>
+
+      <div class="result-row">
+        <div class="slot">
+          <div class="slot-title">Ivan</div>
+          <div class="slot-box">
+            <img id="player-img" alt="Tu elección" />
+          </div>
+        </div>
+        <div class="slot">
+          <div class="slot-title">Sheldon </div>
+          <div class="slot-box">
+            <img id="system-img" alt="Elección del sistema" />
+          </div>
+        </div>
+      </div>
+      <div id="result" class="result-text"></div>
+    </div>
+    <script src="../js/main.js"></script>
+  </body>
+</html>
